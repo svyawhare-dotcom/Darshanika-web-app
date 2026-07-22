@@ -1,0 +1,29 @@
+/* ✅ Simple Elegant Link Button */
+.custom-link-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  background-color:white ;   /* Decent dark blue-gray */
+  color: black;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  min-width: 140px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid;
+}
+
+/* ✅ Hover Effect */
+.custom-link-btn:hover {
+  background-color: #34495e;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ✅ Click Effect */
+.custom-link-btn:active {
+  transform: scale(0.98);
+}

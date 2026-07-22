@@ -1,0 +1,100 @@
+/* Navbar Background */
+.custom-navbar {
+  background-image: url("../Asset/navbar-bg.jpeg");
+  background-size: cover;
+  background-position: center;
+
+  min-height: 50px;
+
+  position: fixed;   /* FIXED navbar */
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  z-index: 1000;     /* above everything */
+}
+
+/* Dark overlay for readability */
+.custom-navbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.5);
+  z-index: -1;
+}
+
+/* Shadow for professional look */
+.custom-navbar {
+  box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+/* Footer Background */
+.custom-footer {
+  background-image: url("../Asset/footer-bg.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Footer overlay */
+.custom-footer {
+  background-color: rgba(0,0,0,0.7);
+    border-top: 2px solid rgba(231, 225, 225, 0.95);
+}
+
+/* Responsive fixes */
+@media (max-width: 768px) {
+  .custom-navbar input,
+  .custom-navbar select {
+    width: 100% !important;
+    margin: 5px 0;
+  }
+}
+
+/*logo*/
+.logo-main {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+
+.logo-icon {
+  font-size: 28px;
+  margin-right: 8px;
+}
+
+.logo-sub {
+  font-size: 11px;
+  margin-left: 50px;
+  letter-spacing: 3px;
+  color: #e6e6e6;
+  font-weight: 300;
+}
+
+/*tabs active*/
+.nav-item-custom {
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.active-tab {
+  background: rgba(246, 245, 245, 0.979);
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.4);
+  border-radius: 8px;
+}
+
+
+.footer-link {
+  color: #f8f9fa;
+  text-decoration: underline;
+  display: block;
+  margin-bottom: 2px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+  color: #3d0bbd7e;
+}
